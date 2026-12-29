@@ -79,3 +79,7 @@ OPTIONS_GHC -fplugin GHC.TypeLits.KnownNat.Solver
 ```
 
 Pragma to the header of your file.
+
+## Contributing
+
+For user-visible changes, [add a changelog entry with qlog](RELEASING.md#changelog-entries) in your PR.
