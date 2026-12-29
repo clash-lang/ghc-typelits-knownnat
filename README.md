@@ -1,6 +1,6 @@
 # ghc-typelits-knownnat
 
-[![Build Status](https://github.com/clash-lang/ghc-typelits-knownnat/actions/workflows/ci.yml/badge.svg?branch=master)](https://github.com/clash-lang/ghc-typelits-knownnat/actions)
+[![Build Status](https://github.com/clash-lang/ghc-typelits-knownnat/actions/workflows/haskell-ci.yml/badge.svg?branch=master)](https://github.com/clash-lang/ghc-typelits-knownnat/actions)
 [![Hackage](https://img.shields.io/hackage/v/ghc-typelits-knownnat.svg)](https://hackage.haskell.org/package/ghc-typelits-knownnat)
 
 A type checker plugin for GHC that can derive "complex" `KnownNat`
